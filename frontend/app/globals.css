@@ -1,1 +1,30 @@
 @import "tailwindcss";
+@theme {
+  --color-mint: #61efc0;
+}
+body {
+  background:
+    radial-gradient(ellipse 42% 48% at 75% 33%, #103330, transparent), #080f16;
+  color: #f4f7fa;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.wrap {
+  width: min(90%, 1200px);
+  margin-inline: auto;
+}
+.panel {
+  background: #101b25;
+  border: 1px solid #263643;
+  border-radius: 18px;
+}
+pre b {
+  font-weight: 400;
+  color: #8799aa;
+}
+pre em {
+  font-style: normal;
+  color: #c6a8ff;
+}
